@@ -51,4 +51,4 @@ The Hospital Management System is a web-based application developed using Java a
 
 B.Tech – Computer Science and Engineering
 
-GitHub: https://github.com/Vandanavandy-1328
+GitHub: https://github.com/Vandanadasannagaari-1328
